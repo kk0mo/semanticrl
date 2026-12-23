@@ -128,6 +128,37 @@ function branch() {
 }
 all('[data-case]').forEach(b=>b.onclick=()=>{caseID=Number(b.dataset.case);branch()});
 
+// Only sort official submissions. The project uses a different task split.
+const results = $('#official tbody');
+const methods = Array.from(results.rows);
+const focusTypes = new Set(['Visuomotor','WAM']);
+function filterMethods(scope) {
+  let count = 0;
+  for (const row of methods) {
+    row.hidden = scope !== 'all' && !focusTypes.has(row.cells[1].textContent.trim());
+    if (!row.hidden) count++;
+  }
+  $('#method-count').textContent = count + ' methods';
+  all('[data-scope]').forEach(button => {
+    button.setAttribute('aria-pressed',String(button.dataset.scope === scope));
+  });
+}
+all('[data-scope]').forEach(button => {
+  button.onclick = () => filterMethods(button.dataset.scope);
+});
+all('#official thead button').forEach(button => {
+  button.onclick = () => {
+    const header = button.closest('th');
+    const ascending = header.getAttribute('aria-sort') === 'descending';
+    $('#official [aria-sort]').removeAttribute('aria-sort');
+    header.setAttribute('aria-sort',ascending ? 'ascending' : 'descending');
+    const score = row => parseFloat(row.cells[header.cellIndex].textContent);
+    const sorted = [...methods].sort((a,b) => (ascending ? 1 : -1) * (score(a) - score(b)));
+    results.replaceChildren(...sorted);
+  };
+});
+filterMethods('focus');
+
 function menu(on) {
   $('#nav').classList.toggle('visible',on);
   $('#menu').setAttribute('aria-expanded',String(on));
