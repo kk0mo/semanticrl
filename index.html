@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>SemanticRL · Robot Learning</title>
-  <meta name="description" content="How can semantic structure help robot policies learn and generalize without LLMs or VLMs?">
+  <meta name="description" content="How can semantic structure help robot policies learn and generalize?">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
   <script defer src="architecture.js"></script>
-  <script defer src="site.js"></script>
+  <script defer src="site.js?v=fd511839"></script>
 </head>
 <body>
   <svg width="0" height="0" aria-hidden="true" style="position:absolute">
@@ -39,7 +39,7 @@
   <main>
     <section id="overview" class="wrap hero">
       <h1>Semantic<span>RL</span></h1>
-      <p>How can semantic structure help robot policies learn and generalize without LLMs or VLMs?</p>
+      <p>How can semantic structure help robot policies learn and generalize?</p>
     </section>
     <section id="architecture" class="band">
       <div class="wrap">
@@ -112,7 +112,7 @@
         <div class="heading">
           <h2 id="board-title">Leaderboard</h2>
           <div class="seg" id="filters" role="group" aria-label="RoboCasa methods">
-            <button type="button" data-scope="focus" aria-controls="official" aria-pressed="true">Visuomotor + WAM</button>
+            <button type="button" data-scope="focus" aria-controls="official" aria-pressed="true">Visuomotor + VLA</button>
             <button type="button" data-scope="all" aria-controls="official" aria-pressed="false">All types</button>
           </div>
         </div>
@@ -137,7 +137,7 @@
         <div class="board benchmark">
           <div class="board-meta">
             <a href="https://robocasa.ai/leaderboard" target="_blank" rel="noopener noreferrer">RoboCasa 365 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-            <span><span id="method-count" aria-live="polite">10 methods</span> · <time datetime="2026-12-17">Dec 17, 2026</time></span>
+            <span><span id="method-count" aria-live="polite">12 methods</span> · <time datetime="2026-12-17">Dec 17, 2026</time></span>
           </div>
           <table id="official">
             <caption class="sr">Official RoboCasa 365 success rates. Select a score column to sort the methods.</caption>
@@ -155,12 +155,12 @@
                 <td class="type"><span class="tag agent-wam">Agent + WAM</span></td>
                 <td data-col="Atomic Seen">87.3%</td><td data-col="Composite Seen">65.4%</td><td data-col="Composite Unseen">40.0%</td><td data-col="Overall">65.2%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/innata-0-wam_2026_11_30.md" target="_blank" rel="noopener noreferrer">Innata-0-WAM</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">87.0%</td><td data-col="Composite Seen">62.9%</td><td data-col="Composite Unseen">29.8%</td><td data-col="Overall">61.0%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/Axiom-0_2026_10_01.md" target="_blank" rel="noopener noreferrer">Axiom-0</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">86.5%</td><td data-col="Composite Seen">59.4%</td><td data-col="Composite Unseen">35.8%</td><td data-col="Overall">61.6%</td>
@@ -170,77 +170,77 @@
                 <td class="type"><span class="tag agent">Agent</span></td>
                 <td data-col="Atomic Seen">84.4%</td><td data-col="Composite Seen">70.0%</td><td data-col="Composite Unseen">76.1%</td><td data-col="Overall">77.1%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/motubrain2_2026_11_10.md" target="_blank" rel="noopener noreferrer">Motubrain 2.0</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">83.5%</td><td data-col="Composite Seen">64.8%</td><td data-col="Composite Unseen">35.2%</td><td data-col="Overall">62.1%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/worlddreamer_v5_2026_10_10.md" target="_blank" rel="noopener noreferrer">WorldDreamer v5</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">82.0%</td><td data-col="Composite Seen">56.0%</td><td data-col="Composite Unseen">31.3%</td><td data-col="Overall">57.5%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/Xiaomi-Robotics_2026_07_08.md" target="_blank" rel="noopener noreferrer">Xiaomi-Robotics-1</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">80.2%</td><td data-col="Composite Seen">57.1%</td><td data-col="Composite Unseen">32.1%</td><td data-col="Overall">57.4%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/MIRA_2026_10_28.md" target="_blank" rel="noopener noreferrer">MIRA</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">80.1%</td><td data-col="Composite Seen">51.5%</td><td data-col="Composite Unseen">28.1%</td><td data-col="Overall">54.3%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/PatchWAM_2026_09_29.md" target="_blank" rel="noopener noreferrer">PatchWAM</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">78.7%</td><td data-col="Composite Seen">46.4%</td><td data-col="Composite Unseen">13.8%</td><td data-col="Overall">47.6%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/LoopWAM_2026_10_20.md" target="_blank" rel="noopener noreferrer">LoopWAM</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">78.0%</td><td data-col="Composite Seen">48.3%</td><td data-col="Composite Unseen">15.4%</td><td data-col="Overall">48.5%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/Meituan-Robotics-0_2026_10_24.md" target="_blank" rel="noopener noreferrer">Meituan-Robotics-0</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">77.6%</td><td data-col="Composite Seen">56.9%</td><td data-col="Composite Unseen">26.9%</td><td data-col="Overall">54.8%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/ProWAM_2026-09-30.md" target="_blank" rel="noopener noreferrer">ProWAM</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">76.0%</td><td data-col="Composite Seen">46.5%</td><td data-col="Composite Unseen">18.2%</td><td data-col="Overall">48.1%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/abot-m0.5_2026_06_29.md" target="_blank" rel="noopener noreferrer">ABot-M0.5</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">75.6%</td><td data-col="Composite Seen">37.7%</td><td data-col="Composite Unseen">3.3%</td><td data-col="Overall">40.3%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/rldx-1_2026_05_20.md" target="_blank" rel="noopener noreferrer">RLDX-1</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">67.6%</td><td data-col="Composite Seen">27.9%</td><td data-col="Composite Unseen">8.5%</td><td data-col="Overall">36.0%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/PRTS-2026_08_18.md" target="_blank" rel="noopener noreferrer">PRTS</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">66.3%</td><td data-col="Composite Seen">30.3%</td><td data-col="Composite Unseen">18.8%</td><td data-col="Overall">39.6%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/worlddreamer_2026_06_20.md" target="_blank" rel="noopener noreferrer">WorldDreamer</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">66.3%</td><td data-col="Composite Seen">26.7%</td><td data-col="Composite Unseen">9.0%</td><td data-col="Overall">35.3%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/gr00t_n1.7_2026_12_10.md" target="_blank" rel="noopener noreferrer">GR00T N1.7</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">65.4%</td><td data-col="Composite Seen">13.5%</td><td data-col="Composite Unseen">6.0%</td><td data-col="Overall">29.8%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/gr00t_n1.6_2026_05_14.md" target="_blank" rel="noopener noreferrer">GR00T N1.6</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">51.1%</td><td data-col="Composite Seen">9.4%</td><td data-col="Composite Unseen">1.7%</td><td data-col="Overall">21.9%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/gr00t_n1.5_2026_05_19.md" target="_blank" rel="noopener noreferrer">GR00T N1.5</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">50.7%</td><td data-col="Composite Seen">14.8%</td><td data-col="Composite Unseen">2.7%</td><td data-col="Overall">23.9%</td>
@@ -250,17 +250,17 @@
                 <td class="type"><span class="tag vla-wm">VLA + WM</span></td>
                 <td data-col="Atomic Seen">48.3%</td><td data-col="Composite Seen">16.3%</td><td data-col="Composite Unseen">3.1%</td><td data-col="Overall">23.6%</td>
               </tr>
-              <tr>
+              <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/gwp01_2026_05_11.md" target="_blank" rel="noopener noreferrer">GigaWorld-Policy 0.1</a></th>
                 <td class="type"><span class="tag wam">WAM</span></td>
                 <td data-col="Atomic Seen">44.4%</td><td data-col="Composite Seen">11.8%</td><td data-col="Composite Unseen">2.9%</td><td data-col="Overall">20.7%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/pi05_2026-04-02.md" target="_blank" rel="noopener noreferrer">π0.5</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">39.6%</td><td data-col="Composite Seen">7.1%</td><td data-col="Composite Unseen">1.2%</td><td data-col="Overall">16.9%</td>
               </tr>
-              <tr hidden>
+              <tr>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/pi0_2026-04-02.md" target="_blank" rel="noopener noreferrer">π0</a></th>
                 <td class="type"><span class="tag vla">VLA</span></td>
                 <td data-col="Atomic Seen">34.6%</td><td data-col="Composite Seen">6.1%</td><td data-col="Composite Unseen">1.1%</td><td data-col="Overall">14.8%</td>

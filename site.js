@@ -131,7 +131,7 @@ all('[data-case]').forEach(b=>b.onclick=()=>{caseID=Number(b.dataset.case);branc
 // Only sort official submissions. The project uses a different task split.
 const results = $('#official tbody');
 const methods = Array.from(results.rows);
-const focusTypes = new Set(['Visuomotor','WAM']);
+const focusTypes = new Set(['Visuomotor','VLA']);
 function filterMethods(scope) {
   let count = 0;
   for (const row of methods) {
