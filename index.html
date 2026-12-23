@@ -7,9 +7,9 @@
   <title>SemanticRL · Robot Learning</title>
   <meta name="description" content="How can semantic structure help robot policies learn and generalize?">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=489dc1d8">
   <script defer src="architecture.js"></script>
-  <script defer src="site.js?v=fd511839"></script>
+  <script defer src="site.js?v=42be1151"></script>
 </head>
 <body>
   <svg width="0" height="0" aria-hidden="true" style="position:absolute">
@@ -116,40 +116,29 @@
             <button type="button" data-scope="all" aria-controls="official" aria-pressed="false">All types</button>
           </div>
         </div>
-        <div class="board project">
-          <table>
-            <caption class="sr">SemanticRL draft figures for our own task split, separate from the official benchmark.</caption>
-            <thead><tr>
-              <th scope="col">Project draft</th>
-              <th scope="col">Type</th>
-              <th scope="col">Atomic Seen <small>20 tasks</small></th>
-              <th scope="col">Atomic Unseen</th>
-            </tr></thead>
-            <tbody>
-              <tr class="ours">
-                <th scope="row">SemanticRL</th>
-                <td class="type"><span class="tag visuomotor">Visuomotor</span></td>
-                <td data-col="Atomic Seen · 20 tasks">75%</td><td data-col="Atomic Unseen">65%</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
         <div class="board benchmark">
           <div class="board-meta">
             <a href="https://robocasa.ai/leaderboard" target="_blank" rel="noopener noreferrer">RoboCasa 365 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-            <span><span id="method-count" aria-live="polite">12 methods</span> · <time datetime="2026-12-17">Dec 17, 2026</time></span>
+            <span><span id="method-count" aria-live="polite">13 methods</span> · <time datetime="2026-12-17">Dec 17, 2026</time></span>
           </div>
           <table id="official">
-            <caption class="sr">Official RoboCasa 365 success rates. Select a score column to sort the methods.</caption>
+            <caption class="sr">SemanticRL uses a separate task split and stays at the top. Select a score column to sort the official RoboCasa 365 results.</caption>
             <thead><tr>
               <th scope="col">Method</th>
               <th scope="col">Type</th>
-              <th scope="col" aria-sort="descending"><button type="button">Atomic Seen<small>18 tasks</small></button></th>
-              <th scope="col"><button type="button">Composite Seen<small>16 tasks</small></button></th>
-              <th scope="col"><button type="button">Composite Unseen<small>16 tasks</small></button></th>
-              <th scope="col"><button type="button">Overall<small>50 tasks</small></button></th>
+              <th scope="col" aria-sort="descending"><button type="button">Atomic Seen</button></th>
+              <th scope="col"><button type="button">Composite Seen</button></th>
+              <th scope="col"><button type="button">Composite Unseen</button></th>
+              <th scope="col"><button type="button">Overall</button></th>
             </tr></thead>
-            <tbody>
+            <tbody class="project-result">
+              <tr class="ours">
+                <th scope="row">SemanticRL <small>Our split</small></th>
+                <td class="type"><span class="tag visuomotor">Visuomotor</span></td>
+                <td data-col="Atomic Seen">75%</td><td data-col="Composite Seen">57%</td><td data-col="Composite Unseen">42%</td><td data-col="Overall" aria-label="Overall unavailable">—</td>
+              </tr>
+            </tbody>
+            <tbody id="submissions">
               <tr hidden>
                 <th scope="row"><a href="https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/Cog-WM-LHMM_2026_11_04.md" target="_blank" rel="noopener noreferrer">Cog-WM LHMM</a></th>
                 <td class="type"><span class="tag agent-wam">Agent + WAM</span></td>

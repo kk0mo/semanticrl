@@ -129,11 +129,11 @@ function branch() {
 all('[data-case]').forEach(b=>b.onclick=()=>{caseID=Number(b.dataset.case);branch()});
 
 // Only sort official submissions. The project uses a different task split.
-const results = $('#official tbody');
+const results = $('#submissions');
 const methods = Array.from(results.rows);
 const focusTypes = new Set(['Visuomotor','VLA']);
 function filterMethods(scope) {
-  let count = 0;
+  let count = $('#official .project-result').rows.length;
   for (const row of methods) {
     row.hidden = scope !== 'all' && !focusTypes.has(row.cells[1].textContent.trim());
     if (!row.hidden) count++;
